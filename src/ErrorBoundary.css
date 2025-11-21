@@ -1,0 +1,76 @@
+/* ERROR BOX CONTAINER */
+.error-container {
+  width: 60%;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #fbd3e9;
+  border: 3px solid #ff66cc;
+  border-radius: 15px;
+  text-align: center;
+  color: #ff1493;
+  box-shadow: 0px 8px 20px rgba(255, 105, 180, 0.25);
+  transition: transform 0.3s ease, 
+              box-shadow 0.3s ease,
+              background-color 0.3s ease;
+}
+
+.error-container:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0px 15px 35px rgba(255, 105, 180, 0.35);
+  background-color: #ffd6eb;
+}
+
+/* TITLE */
+.error-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.error-paragraph {
+  color: #cc0a7b;
+  font-size: 16px;
+  margin-top: 0;
+
+}
+
+.error-btn {
+  background-color: #ff66cc;
+  color: white;
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.25s ease,background-color 0.25s ease,box-shadow 0.25s ease;
+}
+
+/* 🔥 Hover: Pop + Glow */
+.error-btn:hover {
+  background-color: #ff1493;
+  transform: scale(1.08);
+  box-shadow: 0px 8px 20px rgba(255, 20, 147, 0.4);
+}
+
+
+/* CRASH BUTTON */
+.crash-btn {
+  margin: 20px;
+  background-color: #ff66cc;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.25s ease, 
+              background-color 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+/* 🔥 Hover: Pop + Glow */
+.crash-btn:hover {
+  background-color: #ff1493;
+  transform: scale(1.08);
+  box-shadow: 0px 8px 20px rgba(255, 20, 147, 0.4);
+}
